@@ -1,0 +1,22 @@
+# Quicken data files — never commit these
+*.QDF
+*.QIF
+*.qif
+*.qdf
+qdata.json
+qdata.json.*
+
+# Exported transaction CSVs — personal financial data
+actual_export/
+actual_export_gap/
+
+# Actual Budget cache and backup
+actual_api_cache/
+actual_backup_*/
+
+# Dependencies
+node_modules/
+
+# Misc
+*.log
+.DS_Store
